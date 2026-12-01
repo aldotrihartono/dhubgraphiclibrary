@@ -60,7 +60,7 @@
   const footer = $("#site-footer");
   if (footer) footer.outerHTML = `
     <section class="contact" id="contact" aria-labelledby="contact-h">
-      <h2 class="display" id="contact-h">Have a brief? Let’s make it.</h2>
+      <h2 class="display" id="contact-h">Have a design request? Let’s make it.</h2>
       <div class="contact-row">
         <div><a class="mail" href="mailto:${esc(S.email)}">${esc(S.email)}</a></div>
         <div>
