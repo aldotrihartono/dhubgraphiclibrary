@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Selected work</title>
+  <meta name="description" content="Selected identity, packaging and campaign work by the DHub graphic team.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home" id="top">
+  <main>
+    <section class="hero" aria-label="Showreel">
+      <h1 class="sr-only" id="site-title"></h1>
+      <div class="reel" id="reel"></div>
+      <div class="hero-copy">
+        <button class="reel-toggle" id="reel-toggle" type="button" aria-pressed="false">
+          <span class="ic" aria-hidden="true">
+            <svg class="i-pause" width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><rect x="3" y="2" width="2.6" height="10" rx=".6"/><rect x="8.4" y="2" width="2.6" height="10" rx=".6"/></svg>
+            <svg class="i-play" width="14" height="14" viewBox="0 0 14 14" fill="currentColor"><path d="M4 2.2v9.6a.6.6 0 0 0 .9.5l7.6-4.8a.6.6 0 0 0 0-1L4.9 1.7a.6.6 0 0 0-.9.5z"/></svg>
+          </span>
+          <span class="lbl sr-only">Pause showreel</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="statement" aria-label="About our work">
+      <p class="statement-text" id="statement"></p>
+    </section>
+
+    <section class="section" id="work" aria-labelledby="work-h">
+      <div class="section-head">
+        <h2 class="display" id="work-h">Selected work</h2>
+        <p id="work-count"></p>
+      </div>
+      <ul class="grid" id="grid"></ul>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/projects.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
