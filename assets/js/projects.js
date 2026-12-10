@@ -46,7 +46,7 @@ const story = (notes) => [
 
 window.PROJECTS = [
   {
-    slug: "foodclub",
+    slug: "saltwater",
     title: "Food Club",
     year: 2026,
     scope: ["Brand Identity", "Facility Branding", "Signage"],
