@@ -54,10 +54,14 @@ window.PROJECTS = [
     credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "cover.jpg",
     coverWide: "04.jpg",
-    blocks: story([
-      "The tide-line pattern scales from a coaster to a six-metre window graphic without redrawing.",
-      "Navy and sand keep the room calm; mustard is held back for prices and calls to action."
-    ])
+      blocks: [
+      { t: "full",  src: "01.jpg" },
+      { t: "text",  cols: ["Kalimat pertama…", "Kalimat kedua…"] },
+      { t: "pair",  src: ["02.jpg", "03.jpg"] },
+      { t: "full", src: "04.jpg" },
+      { t: "trio",  src: ["05.jpg", "06.jpg", "07.jpg"] },
+      { t: "video",  src: "08.mp4" }
+    ]
   },
   {
     slug: "morning-batch",
