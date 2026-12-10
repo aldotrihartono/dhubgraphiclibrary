@@ -46,13 +46,12 @@ const story = (notes) => [
 
 window.PROJECTS = [
   {
-    slug: "saltwater",
-    title: "Saltwater Supper Club",
-    client: "Saltwater Hospitality",
+    slug: "foodclub",
+    title: "Food Club",
     year: 2026,
-    scope: ["Brand identity", "Menu design", "Signage"],
-    summary: "A seafood supper club moving from pop-up to permanent home needed an identity that felt as relaxed as the room. We built a wide, sturdy wordmark and a tide-line pattern that runs from menus to napkins to the front door.",
-    credits: ["Creative lead: Name Surname", "Designer: Name Surname", "Photography: Name Surname"],
+    scope: ["Brand Identity", "Facility Branding", "Signage"],
+    summary: "A brand system for a food platform that brings curated local restaurants under one roof, built to scale across 10+ planned European cities and piloted in Paris and Lisbon.",
+    credits: ["Creative lead: Aldo", "Designer: Amanda"],
     cover: "cover.jpg",
     coverWide: "04.jpg",
     blocks: story([
