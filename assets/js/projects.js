@@ -21,7 +21,7 @@
 ------------------------------------------------------------------- */
 
 window.SITE = {
-  name: "DHub Graphic",
+  name: "Graphic Project Library",
   // Statement shown between the showreel and the work grid
   statement: "Big brand moments, small everyday materials, every piece gets elevated the same way.",
   email: "graphic@dhub.example",
