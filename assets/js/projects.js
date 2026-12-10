@@ -41,7 +41,7 @@ const story = (notes) => [
   { t: "pair", src: ["02.jpg", "03.jpg"] },
   { t: "full", src: "04.jpg" },
   { t: "trio", src: ["05.jpg", "06.jpg", "07.jpg"] },
-  { t: "full", src: "08.jpg" }
+  { t: "full", src: "08.gif" }
 ];
 
 window.PROJECTS = [
